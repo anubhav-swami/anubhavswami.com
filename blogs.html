@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8"/><meta http-equiv="X-UA-Compatible" content="IE=edge"/><meta name="referrer" content="strict-origin-when-cross-origin"/><meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://www.google-analytics.com; script-src 'self' https://www.googletagmanager.com; base-uri 'self'; form-action 'self'; connect-src 'self' https://www.google-analytics.com https://analytics.google.com; object-src 'none'; upgrade-insecure-requests" /><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-  <meta name="description" content="18 published Cisco blogs and technical guides by Anubhav Swami — covering multicloud security, cloud-native firewalls, Zero Trust, AI security, and AWS/Azure/GCP architecture."/>
+  <meta name="description" content="20 published Cisco blogs and technical guides by Anubhav Swami — covering multicloud security, cloud-native firewalls, Zero Trust, AI security, and AWS/Azure/GCP architecture."/>
   <title>Blog &amp; Publications — Anubhav Swami</title>
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://anubhavswami.com/blogs.html" />
   <meta property="og:title" content="Blog &amp; Publications — Anubhav Swami" />
-  <meta property="og:description" content="18 published Cisco blogs and technical guides by Anubhav Swami — covering multicloud security, cloud-native firewalls, Zero Trust, AI security, and AWS/Azure/GCP architecture." />
+  <meta property="og:description" content="20 published Cisco blogs and technical guides by Anubhav Swami — covering multicloud security, cloud-native firewalls, Zero Trust, AI security, and AWS/Azure/GCP architecture." />
   <meta property="og:image" content="https://anubhavswami.com/assets/images/anubhav-swami.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://anubhavswami.com/assets/images/anubhav-swami.jpg" />
@@ -35,7 +35,8 @@
 .blog-card:hover { border-left-color: var(--ga); }
 .blog-card h3 { font-size: 1rem; line-height: 1.45; }
 .blog-card p  { font-size: .875rem; }
-.blog-card-meta { margin-top: auto; }
+.blog-card-meta { margin-top: auto; flex-wrap: wrap; gap: .5rem 1rem; }
+.blog-card-link { white-space: nowrap; }
 </style>
 <section class="page-hero"><div class="container"><div class="eyebrow">Writing &amp; Research</div><h1 class="h1">Blog &amp;<br><span class="grad-text">Publications</span></h1><p class="lead">Technical whitepapers, architecture guides, and insights on cloud security, AI, and network infrastructure.</p></div></section>
 
@@ -44,9 +45,23 @@
     <div class="sec-header fade-in">
       <div class="eyebrow">Cisco Publications</div>
       <h2 class="sec-title h2">Published Whitepapers &amp; Architecture Guides</h2>
-      <p class="sec-desc">18 published articles on Cisco Blogs covering multicloud security, cloud-native firewalls, and hybrid cloud architectures. <a href="https://blogs.cisco.com/author/anubhavswami" target="_blank" rel="noopener noreferrer" class="cvd-link" style="margin-left:.5rem;">View All on Cisco →</a></p>
+      <p class="sec-desc">20 published Cisco blogs and architecture guides covering multicloud security, cloud-native firewalls, and hybrid cloud architectures. <a href="https://blogs.cisco.com/author/anubhavswami" target="_blank" rel="noopener noreferrer" class="cvd-link" style="margin-left:.5rem;">View All on Cisco →</a></p>
     </div>
     <div class="cols-2 fade-in">
+
+      <div class="blog-card">
+        <span class="tag tag-orange" style="align-self:flex-start;margin-bottom:1rem;">Azure · VPN</span>
+        <h3>Architecting Global Resilient Remote Access with Cisco Security on Microsoft Azure</h3>
+        <p>A reference architecture for geo-redundant remote access VPN across five Azure regions behind a single global VPN URL. Combines Cisco Firewall, Secure Client, and ISE with Azure DNS and global and regional load balancers to recover from firewall, zone, and regional failures.</p>
+        <div class="blog-card-meta"><span class="blog-card-date">Reference Architecture Guide</span><span style="display:flex;gap:1rem;"><a href="https://www.linkedin.com/posts/anubhavswami_ciscosecurity-ravpn-azure-activity-7531116756531306496-Pyd9/" target="_blank" rel="noopener noreferrer" class="blog-card-link">LinkedIn →</a><a href="https://www.cisco.com/c/en/us/products/collateral/security/firewalls/virtual-firewalls/threat-defense-virtual-public-cloud/global-resilient-remote-access-og.pdf" target="_blank" rel="noopener noreferrer" class="blog-card-link">Read →</a></span></div>
+      </div>
+
+      <div class="blog-card">
+        <span class="tag tag-orange" style="align-self:flex-start;margin-bottom:1rem;">AWS · VPN</span>
+        <h3>Building a Resilient Geo-Redundant Hybrid Workspace with Cisco Security on AWS</h3>
+        <p>A Cisco Validated Design for globally distributed remote access VPN across five AWS Regions behind a single global VPN URL. Combines Cisco Firewall, Secure Client, and ISE with Route 53, Global Accelerator, and Network Load Balancer to stay available through firewall, zone, and regional failures.</p>
+        <div class="blog-card-meta"><span class="blog-card-date">Reference Architecture Guide</span><a href="https://www.cisco.com/c/en/us/products/collateral/security/firewalls/virtual-firewalls/building-resilient-geo-redundant-ag.pdf" target="_blank" rel="noopener noreferrer" class="blog-card-link">Read →</a></div>
+      </div>
 
       <div class="blog-card">
         <span class="tag tag-orange" style="align-self:flex-start;margin-bottom:1rem;">Multicloud</span>
